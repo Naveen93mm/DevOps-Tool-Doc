@@ -3,7 +3,7 @@
 > Jenkins is an automation tool that builds, tests and deploys code.
 
 ## 1. Before You Start
-- Use an Amazon Linux 2023 EC2 instance with at least 2 GB RAM.
+- Use an Amazon Linux 2023 EC2 instance with at least 8 GB RAM.
 - In the AWS **Security Group**, allow ports **22** and **8080** from your IP. No `firewalld` is needed.
 
 ## 2. Install Jenkins with One Script
